@@ -1,24 +1,63 @@
-/* Reset */
+/* FONTS: SELF-HOSTING */
+
+/* dm-serif-display-regular - latin */
+@font-face {
+  font-display: swap;
+  font-family: "DM Serif Display";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/dm-serif-display-v17-latin-regular.woff2") format("woff2");
+}
+/* dm-sans-regular - latin */
+@font-face {
+  font-display: swap;
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/dm-sans-v17-latin-regular.woff2") format("woff2");
+}
+/* dm-sans-700 - latin */
+@font-face {
+  font-display: swap;
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 700;
+  src: url("../fonts/dm-sans-v17-latin-700.woff2") format("woff2");
+}
+
+/* RESET */
 *,
 *::before,
 *::after {
   box-sizing: border-box;
 }
 
-*{
+* {
   margin: 0;
 }
 
-/* Variables */
+/* VARIABLES */
 :root {
   --color-bg: oklch(0.97 0.01 80);
   --color-surface: oklch(0.93 0.015 80);
   --color-text: oklch(0.22 0.02 50);
   --color-accent: oklch(0.52 0.13 40);
+  --font-heading: "DM Serif Display", Georgia, serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
 }
 
-/* Base styles */
+/* BASE STYLES */
 body {
   background-color: var(--color-bg);
   color: var(--color-text);
+  font-family: var(--font-body);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  line-height: 1.1;
+  font-weight: 400;
 }
