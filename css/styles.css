@@ -1,3 +1,15 @@
+/* Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+*{
+  margin: 0;
+}
+
+/* Variables */
 :root {
   --color-bg: oklch(0.97 0.01 80);
   --color-surface: oklch(0.93 0.015 80);
@@ -5,8 +17,8 @@
   --color-accent: oklch(0.52 0.13 40);
 }
 
+/* Base styles */
 body {
   background-color: var(--color-bg);
   color: var(--color-text);
 }
-
