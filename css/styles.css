@@ -1,5 +1,4 @@
 /* FONTS: SELF-HOSTING */
-
 /* dm-serif-display-regular - latin */
 @font-face {
   font-display: swap;
@@ -44,6 +43,19 @@
   --color-accent: oklch(0.52 0.13 40);
   --font-heading: "DM Serif Display", Georgia, serif;
   --font-body: "DM Sans", system-ui, sans-serif;
+  /* Font sizes */
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: clamp(1.75rem, 1.2rem + 2vw, 2.5rem);
+  --fs-xxl: clamp(2.5rem, 1.5rem + 4vw, 4rem);
+  /* Spacing */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2rem;
+  --space-xl: 3rem;
+  --space-section: clamp(3rem, 2rem + 5vw, 6rem);
 }
 
 /* BASE STYLES */
@@ -60,4 +72,19 @@ h3 {
   font-family: var(--font-heading);
   line-height: 1.1;
   font-weight: 400;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: var(--fs-xxl);
+}
+h2 {
+  font-size: var(--fs-xl);
+}
+h3 {
+  font-size: var(--fs-lg);
+}
+
+small {
+  font-size: var(--fs-sm);
 }
