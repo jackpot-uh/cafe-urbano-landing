@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Café de especialidad en Ciudad Vieja | Café Urbano</title>
     <meta
       name="description"
       content="Café de especialidad y pastelería europea en Ciudad Vieja. Espresso italiano y croissants franceses recién horneados. Abierto todos los días."
@@ -15,127 +16,138 @@
       crossorigin
     />
     <link rel="stylesheet" href="./css/styles.css" />
-    <title>Café de especialidad en Ciudad Vieja | Café Urbano</title>
   </head>
   <body>
     <header>
-      <a href="#top">Café Urbano</a>
-      <nav>
-        <ul>
-          <li><a href="#menu">Menú</a></li>
-          <li><a href="#about">Nosotros</a></li>
-          <li><a href="#location">Ubicación</a></li>
-        </ul>
-      </nav>
+      <div class="container">
+        <a href="#top">Café Urbano</a>
+        <nav>
+          <ul>
+            <li><a href="#menu">Menú</a></li>
+            <li><a href="#about">Nosotros</a></li>
+            <li><a href="#location">Ubicación</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
     <main>
       <section aria-labelledby="hero-title">
-        <h1 id="hero-title">
-          Café de especialidad y pastelería europea en Ciudad Vieja
-        </h1>
-        <p>
-          Croissants franceses, espresso italiano y pan de masa madre, hechos
-          cada mañana.
-        </p>
-        <a href="#menu">Ver el menú</a>
+        <div class="container">
+          <h1 id="hero-title">
+            Café de especialidad y pastelería europea en Ciudad Vieja
+          </h1>
+          <p>
+            Croissants franceses, espresso italiano y pan de masa madre, hechos
+            cada mañana.
+          </p>
+          <a href="#menu">Ver el menú</a>
+        </div>
       </section>
       <section id="menu" aria-labelledby="menu-title">
-        <h2 id="menu-title">Nuestro menú</h2>
-        <ul>
-          <li>
-            <article>
-              <h3>Espresso</h3>
-              <p>Doble, café de especialidad tostado en casa.</p>
-              <p>$120</p>
-            </article>
-          </li>
-          <li>
-            <article>
-              <h3>Cappuccino</h3>
-              <p>Espresso, leche cremosa y cacao.</p>
-              <p>$160</p>
-            </article>
-          </li>
-          <li>
-            <article>
-              <h3>Croissant de manteca</h3>
-              <p>Receta francesa, horneado cada mañana.</p>
-              <p>$140</p>
-            </article>
-          </li>
-          <li>
-            <article>
-              <h3>Focaccia de romero</h3>
-              <p>Masa madre, aceite de oliva y sal marina.</p>
-              <p>$190</p>
-            </article>
-          </li>
-          <li>
-            <article>
-              <h3>Tiramisú</h3>
-              <p>Receta de la nonna, con mascarpone y café.</p>
-              <p>$220</p>
-            </article>
-          </li>
-        </ul>
+        <div class="container">
+          <h2 id="menu-title">Nuestro menú</h2>
+          <ul>
+            <li>
+              <article>
+                <h3>Espresso</h3>
+                <p>Doble, café de especialidad tostado en casa.</p>
+                <p>$120</p>
+              </article>
+            </li>
+            <li>
+              <article>
+                <h3>Cappuccino</h3>
+                <p>Espresso, leche cremosa y cacao.</p>
+                <p>$160</p>
+              </article>
+            </li>
+            <li>
+              <article>
+                <h3>Croissant de manteca</h3>
+                <p>Receta francesa, horneado cada mañana.</p>
+                <p>$140</p>
+              </article>
+            </li>
+            <li>
+              <article>
+                <h3>Focaccia de romero</h3>
+                <p>Masa madre, aceite de oliva y sal marina.</p>
+                <p>$190</p>
+              </article>
+            </li>
+            <li>
+              <article>
+                <h3>Tiramisú</h3>
+                <p>Receta de la nonna, con mascarpone y café.</p>
+                <p>$220</p>
+              </article>
+            </li>
+          </ul>
+        </div>
       </section>
       <section id="about" aria-labelledby="about-title">
-        <h2 id="about-title">Nuestra historia</h2>
-        <p>
-          Abrimos en <time datetime="2019">2019</time> con una idea simple:
-          traer a Montevideo el café de los bistrós de París y las mañanas de
-          una panadería italiana. Todo se hornea acá, todos los días.
-        </p>
+        <div class="container">
+          <h2 id="about-title">Nuestra historia</h2>
+          <p>
+            Abrimos en <time datetime="2019">2019</time> con una idea simple:
+            traer a Montevideo el café de los bistrós de París y las mañanas de
+            una panadería italiana. Todo se hornea acá, todos los días.
+          </p>
+        </div>
       </section>
       <section id="location" aria-labelledby="location-title">
-        <h2 id="location-title">Dónde estamos</h2>
-        <address>
-          <p>Dirección: Pasaje de los Olivos 214, Ciudad Vieja, Montevideo</p>
-          <p>Teléfono: <a href="tel:+59899123456">099 123 456</a></p>
-        </address>
-        <table>
-          <caption>
-            Horario
-          </caption>
-          <thead>
-            <tr>
-              <th scope="col">Día</th>
-              <th scope="col">Horario</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th scope="row">Lunes a viernes</th>
-              <td>
-                <time datetime="08:00">8:00</time> a
-                <time datetime="19:00">19:00</time>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">Sábados</th>
-              <td>
-                <time datetime="09:00">9:00</time> a
-                <time datetime="20:00">20:00</time>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">Domingos</th>
-              <td>
-                <time datetime="09:00">9:00</time> a
-                <time datetime="14:00">14:00</time>
-              </td>
-            </tr>
-          </tbody>
-        </table>
+        <div class="container">
+          <h2 id="location-title">Dónde estamos</h2>
+          <address>
+            <p>Dirección: Pasaje de los Olivos 214, Ciudad Vieja, Montevideo</p>
+            <p>Teléfono: <a href="tel:+59899123456">099 123 456</a></p>
+          </address>
+          <table>
+            <caption>
+              Horario
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Día</th>
+                <th scope="col">Horario</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Lunes a viernes</th>
+                <td>
+                  <time datetime="08:00">8:00</time> a
+                  <time datetime="19:00">19:00</time>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">Sábados</th>
+                <td>
+                  <time datetime="09:00">9:00</time> a
+                  <time datetime="20:00">20:00</time>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">Domingos</th>
+                <td>
+                  <time datetime="09:00">9:00</time> a
+                  <time datetime="14:00">14:00</time>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </section>
     </main>
     <footer>
-      <p>
-        Instagram:
-        <a href="https://www.instagram.com/cafeurbano.uy">@cafeurbano.uy</a>
-      </p>
-      <p>Email: <a href="mailto:hola@cafeurbano.uy">hola@cafeurbano.uy</a></p>
-      <p><small>© 2026 Café Urbano</small></p>
+      <div class="container">
+        <p>
+          Instagram:
+          <a href="https://www.instagram.com/cafeurbano.uy">@cafeurbano.uy</a>
+        </p>
+        <p>Email: <a href="mailto:hola@cafeurbano.uy">hola@cafeurbano.uy</a></p>
+        <p><small>© 2026 Café Urbano</small></p>
+      </div>
     </footer>
   </body>
 </html>
