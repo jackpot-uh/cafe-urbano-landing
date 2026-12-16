@@ -95,3 +95,46 @@ small {
   margin-inline: auto;
   padding-inline: var(--space-md);
 }
+
+/* Header */
+header {
+  padding-block: var(--space-sm);
+}
+
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header nav ul {
+  display: flex;
+  gap: var(--space-md);
+  list-style: none;
+  padding: 0;
+}
+
+/* Links */
+a {
+  color: var(--color-accent);
+  text-underline-offset: 0.2em;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+}
+
+header a {
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+header a:hover {
+  color: var(--color-accent);
+}
+
+.logo {
+  font-family: var(--font-heading);
+  font-size: var(--fs-lg);
+}
