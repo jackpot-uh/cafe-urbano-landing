@@ -43,6 +43,7 @@
   --color-accent: oklch(0.52 0.13 40);
   --font-heading: "DM Serif Display", Georgia, serif;
   --font-body: "DM Sans", system-ui, sans-serif;
+  --color-accent-hover: oklch(0.45 0.13 40);
   /* Font sizes */
   --fs-sm: 0.875rem;
   --fs-base: 1rem;
@@ -141,4 +142,29 @@ header a:hover {
 /* Section */
 section {
   padding-block: var(--space-section);
+}
+
+/* Hero */
+.hero .container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-md);
+}
+
+.hero p {
+  font-size: var(--fs-lg);
+  max-width: 45ch;
+}
+
+/* Components */
+.button {
+  display: inline-block;
+  padding-block: var(--space-sm);
+  padding-inline: var(--space-lg);
+  background-color: var(--color-accent);
+  color: var(--color-bg);
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 999px;
 }
