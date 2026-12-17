@@ -167,4 +167,9 @@ section {
   font-weight: 700;
   text-decoration: none;
   border-radius: 999px;
+  transition: background-color 0.2s;
+}
+
+.button:hover {
+  background-color: var(--color-accent-hover);
 }
