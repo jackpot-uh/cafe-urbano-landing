@@ -89,6 +89,16 @@ small {
   font-size: var(--fs-sm);
 }
 
+a {
+  color: var(--color-accent);
+  text-underline-offset: 0.2em;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+}
+
 /* Layout */
 .container {
   max-width: 72rem;
@@ -114,17 +124,6 @@ header nav ul {
   padding: 0;
 }
 
-/* Links */
-a {
-  color: var(--color-accent);
-  text-underline-offset: 0.2em;
-}
-
-a:focus-visible {
-  outline: 2px solid var(--color-accent);
-  outline-offset: 4px;
-}
-
 header a {
   color: var(--color-text);
   text-decoration: none;
@@ -137,4 +136,9 @@ header a:hover {
 .logo {
   font-family: var(--font-heading);
   font-size: var(--fs-lg);
+}
+
+/* Section */
+section {
+  padding-block: var(--space-section);
 }
